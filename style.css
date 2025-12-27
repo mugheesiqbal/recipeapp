@@ -1,0 +1,176 @@
+/* * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+body{
+    background: darkslategrey;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+header{
+    background: burlywood;
+    color: white;
+    padding: 16px;
+    text-align: center;
+}
+header input{
+    margin-top:0.5rem;
+    padding: 0.5rem;
+    width: 80%;
+    max-width: 400px;
+    border: none;
+    border-radius: 5px;
+}
+main{
+   flex:1;
+   padding: 1rem;
+
+}
+#recipe-list{
+display: grid;
+grid-template-columns: repeat(auto-fill, minmax(220px,1fr));
+gap:1rem;
+}
+.recipe-card {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.recipe-card:hover {
+  transform: scale(1.05);
+}
+
+#recipe-detail.hidden{
+  display: none;
+}
+#recipe-detail{
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+}
+footer{
+  background: #333;
+  color: white;
+  padding: 1rem;
+}
+footer form{
+  display: flex;
+  flex-direction: column;
+  gap: 0.5;
+}
+footer input, footer textarea, footer button{
+
+  padding: 0.5rem;
+  border: none;
+  border-radius: 5px;
+}
+footer button{
+  background: #ff7043;
+  color: white;
+  cursor: pointer;
+}
+footer button:hover {
+  background: #e64a19;
+} */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f8f8f8;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background: #ff7043;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+header input {
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  width: 80%;
+  max-width: 400px;
+  border: none;
+  border-radius: 5px;
+}
+
+main {
+  flex: 1;
+  padding: 1rem;
+}
+
+#recipe-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.recipe-card {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.recipe-card:hover {
+  transform: scale(1.05);
+}
+
+#recipe-detail.hidden {
+  display: none;
+}
+
+#recipe-detail {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+footer {
+  background: #333;
+  color: white;
+  padding: 1rem;
+}
+
+footer form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+footer input,
+footer textarea,
+footer button {
+  padding: 0.5rem;
+  border: none;
+  border-radius: 5px;
+}
+
+footer button {
+  background: #ff7043;
+  color: white;
+  cursor: pointer;
+}
+
+footer button:hover {
+  background: #e64a19;
+}
